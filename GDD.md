@@ -94,7 +94,7 @@ querida Españita.
 Se utilizaron páginas de contenido Fan Art como [DevianArt](https://www.deviantart.com/) para las criaturas.
 ![POKE](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bf66e89e-6829-459f-aebe-3a7aa9738415/d5u7pm7-4ef7b6a6-bda4-4abb-a473-e88bfa6493fa.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2JmNjZlODllLTY4MjktNDU5Zi1hZWJlLTNhN2FhOTczODQxNVwvZDV1N3BtNy00ZWY3YjZhNi1iZGE0LTRhYmItYTQ3My1lODhiZmE2NDkzZmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.L3ohVunEtZ8CdXXM7EOQjhhLkCbhdmJaX_s_hEjjy2Q)
 
-Para los escenarios ![Pokim](https://assetstore.unity.com/packages/2d/environments/pixel-art-top-down-basic-187605)
+Para los escenarios ![pokime](https://assetstorev1-prd-cdn.unity3d.com/key-image/dcbc8b76-6720-4fe2-91fd-0b418cedfa3e.webp)
 
 
 
