@@ -37,4 +37,7 @@ El objetivo final será el de tener el equipo mas poderoso de la region de Joé.
 La jugabilidad puede recordar a cierta franquicia de Game Freak y Nintendo, pero los seres creados son completamente nuevos y existen tipos y debilidades nuevos y diferentes.
 Final Fantasy Tactis por el sistema de trabajos que se implementará. Wario Were, un juego llamativo a la par que rompedor con lo convencional, minijuegos en diferentes partes del mapa. Zelda and the minis cup, en cierta parte de la historia el personaje disminuira de tamaño.
 
+## Historia
+Apareces en un camión de mudanzas, te estas cambiando de casa y esta todo desordenado, subes a tu habitación y ...
+
 
