@@ -2,7 +2,7 @@
 ***
 
 ##  Título: 
-### POKIMONE
+POKIMONE
 
 ## Estudio: 
 RachaDEV
@@ -13,9 +13,11 @@ Creado por un desarrollador independiente con el nombre de Racha
 ## Plataforma: 
 Enfocado principalmente para PC y Dispositivos móviles.
 
-## Versión: 0.1
+## Versión: 
+0.1
 
-## Categoría: RPG en 2.5D
+## Categoría: 
+RPG en 2.5D
 
 ## Público: 
 Apto para todos los públicos / E(Everyone)
@@ -59,7 +61,7 @@ La familia de Ash se ha mudado a pueblo Paleto, nuestro protagonista, no
 sale mucho de casa ya que no conoce a demasiada gente, además
 una alerta por coronavirus hace que todos se queden en casa en cuarentena.
 Pero no todo van a ser malas noticias, el profesor Oak nos ha dejado 3 de los
-pokemon iniciales en nuestra habitación. Solo podremos elegir uno, de lo
+pokimones iniciales en nuestra habitación. Solo podremos elegir uno, de lo
 contrario nuestra madre se cabreará con nosotros y no nos dará la paga del
 mes.
 Mas avanzada la historia, el objetivo principal de nuestro personaje sera
@@ -89,7 +91,7 @@ querida Españita.
 - Tarjeta gráfica INTEL GRAPHIC 4000 o superior, o Nvidia o ATI con un 1G VRAM dedicada o superior.
 
 # Mockup
-Se utilizaron 
+Se utilizaron páginas de contenido Fan Art como [DevianArt](https://www.deviantart.com/)
 
 
 
