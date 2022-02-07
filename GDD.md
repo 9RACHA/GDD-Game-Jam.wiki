@@ -40,4 +40,26 @@ Final Fantasy Tactis por el sistema de trabajos que se implementará. Wario Were
 ## Historia
 Apareces en un camión de mudanzas, te estas cambiando de casa y esta todo desordenado, subes a tu habitación y ...
 
+***
+
+# Hardware/Software
+
+## Tecnologías empleadas:
+**Unity**: es un motor de videojuegos multiplataforma creado por Unity Technologies.
+
+**Visual Studio Code**: editor de código fuente desarrollado por Microsoft.
+
+## Requisitos **mínimos**:
+- 15 Gb de espacio libre en el disco.
+- 4 Gb de memoria RAM.
+- Windows 7 o superior o MacOS X 10.8 o superior.
+- Tarjeta gráfica con DX9 o DX11.
+
+## Requisitos **recomendados**:
+- 15 GB de espacio libre en el disco.
+- 8 GB de memoria RAM.
+- Windows 7 o superior o Mac OS X 10.8 o superior.
+- Tarjeta gráfica con DX9 o DX11.
+- Tarjeta gráfica INTEL GRAPHIC 4000 o superior, o Nvidia o ATI con un 1G VRAM dedicada o superior.
+
 
