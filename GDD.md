@@ -54,7 +54,6 @@ El combate será por turnos y cada Pokimone tendrá unas habilidades Vida, Fuerz
 
 ## Competencias/Inspiración:
 La jugabilidad puede recordar a cierta franquicia de Game Freak y Nintendo, pero los seres creados son completamente nuevos y existen tipos y debilidades nuevos y diferentes.
-
 ![RUB](https://static.wikia.nocookie.net/espokemon/images/0/03/Car%C3%A1tula_de_Rub%C3%AD.png/revision/latest?cb=20110508145005)
 
 Final Fantasy Tactis por el sistema de trabajos que se implementará. 
