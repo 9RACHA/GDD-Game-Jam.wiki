@@ -16,7 +16,7 @@ Enfocado principalmente para PC y Dispositivos móviles.
 ## Categoría: RPG en 2.5D
 
 ## Público: 
-Apto para todos los públicos
+Apto para todos los públicos / E(Everyone)
 
 ***
 
@@ -33,12 +33,36 @@ Apto para todos los públicos
 En Pokimone, tendrás que entrenar a ciertos seres fantásticos para que te ayuden a superar obstáculos en tu viaje por el mundo Pokimone.
 El objetivo final será el de tener el equipo mas poderoso de la region de Joé.
 
+## Flujo del juego :
+El jugador podrá tener hasta un máximo de 6 pokemon en su equipo, si se
+debilitan perderá y será teletransportado a un centro pokimone.
+
+## Entornos :
+La 1o Planta de tu casa, la planta baja, El
+laboratorio del profesor, Pueblo Lavanderia, y ruta 1.
+
+![PK](https://s3.eu-west-3.amazonaws.com/dexertoes-assets-production-7d0f29e6/uploads/2020/05/19181933/pokemon-rubi-y-zafiro.png)
+
+## Sistema de combate: 
+El combate será por turnos y cada Pokimone tendrá unas habilidades Vida, Fuerza y Defensa. Así como un nivel máximo que es el 100.
+![POK](https://pm1.narvii.com/6172/c5297f4f41e5f426e758a74d87a81ed234c9c8ae_hq.jpg)
+ 
+
 ## Competencias/Inspiración:
 La jugabilidad puede recordar a cierta franquicia de Game Freak y Nintendo, pero los seres creados son completamente nuevos y existen tipos y debilidades nuevos y diferentes.
 Final Fantasy Tactis por el sistema de trabajos que se implementará. Wario Were, un juego llamativo a la par que rompedor con lo convencional, minijuegos en diferentes partes del mapa. Zelda and the minis cup, en cierta parte de la historia el personaje disminuira de tamaño.
 
 ## Historia
-Apareces en un camión de mudanzas, te estas cambiando de casa y esta todo desordenado, subes a tu habitación y ...
+La familia de Ash se ha mudado a pueblo Paleto, nuestro protagonista, no
+sale mucho de casa ya que no conoce a demasiada gente, además
+una alerta por coronavirus hace que todos se queden en casa en cuarentena.
+Pero no todo van a ser malas noticias, el profesor Oak nos ha dejado 3 de los
+pokemon iniciales en nuestra habitación. Solo podremos elegir uno, de lo
+contrario nuestra madre se cabreará con nosotros y no nos dará la paga del
+mes.
+Mas avanzada la historia, el objetivo principal de nuestro personaje sera
+llegar a ser un maestro de los e-sports y ganar un titulo mundial para su
+querida Españita.
 
 ***
 
@@ -61,5 +85,9 @@ Apareces en un camión de mudanzas, te estas cambiando de casa y esta todo desor
 - Windows 7 o superior o Mac OS X 10.8 o superior.
 - Tarjeta gráfica con DX9 o DX11.
 - Tarjeta gráfica INTEL GRAPHIC 4000 o superior, o Nvidia o ATI con un 1G VRAM dedicada o superior.
+
+# Mockup
+Se utilizaron 
+
 
 
