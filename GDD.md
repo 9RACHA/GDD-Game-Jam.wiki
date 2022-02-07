@@ -91,7 +91,13 @@ querida Españita.
 - Tarjeta gráfica INTEL GRAPHIC 4000 o superior, o Nvidia o ATI con un 1G VRAM dedicada o superior.
 
 # Mockup
-Se utilizaron páginas de contenido Fan Art como [DevianArt](https://www.deviantart.com/)
+Se utilizaron páginas de contenido Fan Art como [DevianArt](https://www.deviantart.com/) para las criaturas.
+![POKE](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bf66e89e-6829-459f-aebe-3a7aa9738415/d5u7pm7-4ef7b6a6-bda4-4abb-a473-e88bfa6493fa.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2JmNjZlODllLTY4MjktNDU5Zi1hZWJlLTNhN2FhOTczODQxNVwvZDV1N3BtNy00ZWY3YjZhNi1iZGE0LTRhYmItYTQ3My1lODhiZmE2NDkzZmEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.L3ohVunEtZ8CdXXM7EOQjhhLkCbhdmJaX_s_hEjjy2Q)
+
+Para los escenarios ![Pokim](https://assetstore.unity.com/packages/2d/environments/pixel-art-top-down-basic-187605)
+
+
+
 
 
 
