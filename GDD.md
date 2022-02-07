@@ -61,7 +61,6 @@ Final Fantasy Tactis por el sistema de trabajos que se implementará.
 ![fin](https://i.ebayimg.com/images/g/k4QAAOSwIIthiouP/s-l600.jpg)
 
 Wario Were, un juego llamativo a la par que rompedor con lo convencional, minijuegos en diferentes partes del mapa. 
-![WAR](https://static.wikia.nocookie.net/mario/images/f/f0/WarioWare_Gold_Boxart_NA.jpeg/revision/latest?cb=20180701235542&path-prefix=es)
 
 Zelda and the minis cup, en cierta parte de la historia el personaje disminuira de tamaño.
 ![cUP](https://i.blogs.es/d70aad/minish01/450_1000.jpeg)
