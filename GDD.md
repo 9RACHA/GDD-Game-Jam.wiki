@@ -96,8 +96,7 @@ Se utilizaron páginas de contenido Fan Art como [DevianArt](https://www.deviant
 
 Para los escenarios ![pokime](https://assetstorev1-prd-cdn.unity3d.com/key-image/dcbc8b76-6720-4fe2-91fd-0b418cedfa3e.webp)
 
+***
 
-
-
-
-
+## Flujo de mercado
+Sera un Free to play con anuncios integrados. Podrá tener potencial de ser un juego Streameable por lo que tendrá potencial para que llegue a mas gente.
