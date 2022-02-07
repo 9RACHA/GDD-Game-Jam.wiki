@@ -38,7 +38,7 @@ En Pokimone, tendrás que entrenar a ciertos seres fantásticos para que te ayud
 El objetivo final será el de tener el equipo mas poderoso de la region de Joé.
 
 ## Flujo del juego :
-El jugador podrá tener hasta un máximo de 6 pokemon en su equipo, si se
+El jugador podrá tener hasta un máximo de 6 pokimone en su equipo, si se
 debilitan perderá y será teletransportado a un centro pokimone.
 
 ## Entornos :
@@ -54,7 +54,17 @@ El combate será por turnos y cada Pokimone tendrá unas habilidades Vida, Fuerz
 
 ## Competencias/Inspiración:
 La jugabilidad puede recordar a cierta franquicia de Game Freak y Nintendo, pero los seres creados son completamente nuevos y existen tipos y debilidades nuevos y diferentes.
-Final Fantasy Tactis por el sistema de trabajos que se implementará. Wario Were, un juego llamativo a la par que rompedor con lo convencional, minijuegos en diferentes partes del mapa. Zelda and the minis cup, en cierta parte de la historia el personaje disminuira de tamaño.
+
+![RUB](https://static.wikia.nocookie.net/espokemon/images/0/03/Car%C3%A1tula_de_Rub%C3%AD.png/revision/latest?cb=20110508145005)
+
+Final Fantasy Tactis por el sistema de trabajos que se implementará. 
+![fin](https://i.ebayimg.com/images/g/k4QAAOSwIIthiouP/s-l600.jpg)
+
+Wario Were, un juego llamativo a la par que rompedor con lo convencional, minijuegos en diferentes partes del mapa. 
+![WAR](https://static.wikia.nocookie.net/mario/images/f/f0/WarioWare_Gold_Boxart_NA.jpeg/revision/latest?cb=20180701235542&path-prefix=es)
+
+Zelda and the minis cup, en cierta parte de la historia el personaje disminuira de tamaño.
+![cUP](https://i.blogs.es/d70aad/minish01/450_1000.jpeg)
 
 ## Historia
 La familia de Ash se ha mudado a pueblo Paleto, nuestro protagonista, no
